@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+}
+
+.center-border {
+    opacity: 0.85;
+    background-color: white;
+    color: #000000;
+    width: 430px;
+    height: 500px;
+    text-align: center;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 15px;
+    border-color: red;
+    margin-top: 60px;
+}
+
+.center-border p {
+    font-size: 20px;
+    font-family: Arial;
+    color: #000000;
+}
+
+.center-border h1 {
+    font-size: 50px;
+    font-family: Arial;
+    color: #000000;
+    margin-bottom: -5%
+}
+
+p {
+    animation: typewriter 2s steps(13) infinite alternate, blink 800ms steps(13) infinite normal;
+    overflow: hidden;
+}
+
+.picture {
+    height: 130px;
+    width: 130px;
+    margin-left: 155px;
+    margin-right: 155px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    border-radius: 50%;
+    border-color: red;
+    border-width: 1px;
+    border-style: solid;
+}
+
+audio {
+    border-color: red;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.media {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-top: 30px;
+}
+
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+.cv {
+    text-align: left;
+    margin-top: 60px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #007bff;
+    font-family: Arial;
+    height: 380px;
+    position: relative;
+    width: 280px;
+}
+
+.picturejs {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    transform: translateX(-180%);
+    margin-top: 20px;
+    border-radius: 50%;
+    z-index: 1;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #007bff;
+}
+
+.cvinfo {
+    float: right;
+    position: flex;
+    margin-right: 60px;
+    border-bottom: 1px solid blue;
+}
+
+.cvtext {
+    margin-top: 70px;
+}
